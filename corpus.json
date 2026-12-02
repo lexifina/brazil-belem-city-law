@@ -1,0 +1,21 @@
+{
+ "corpus": "br/para/belem/acts",
+ "path": "brazil/para/belem/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Belém",
+ "name": "Belém",
+ "code": "BR-PA-BELEM",
+ "language": "pt",
+ "coverage": "1 acts, 1 dated versions from 2026-09-09 to 2026-09-09; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2026-09-09",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Câmara Municipal de Belém.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
